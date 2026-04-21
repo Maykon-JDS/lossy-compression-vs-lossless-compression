@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Compressão de Imagens: Com Perda vs Sem Perda</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <h1>Compressao de Imagens: Com Perda vs Sem Perda</h1>
+        <p>Entenda os conceitos e diferencas entre compressao lossy e lossless.</p>
+    </header>
+
+    <main>
+        <section id="problema">
+            <h2>Compressao de Imagens</h2>
+            <h3>Problema:</h3>
+            <p>Imagens ocupam muito espaco.</p>
+            <h3>Solucao:</h3>
+            <p>Compressao</p>
+        </section>
+
+        <section id="vantagens">
+            <h2>Vantagens da Compressao</h2>
+            <ul>
+                <li>Menos espaco em disco</li>
+                <li>Mais rapido para enviar (internet)</li>
+            </ul>
+        </section>
+
+        <section id="upload">
+            <h2>Enviar Imagem para Comparacao</h2>
+            <input type="file" id="imageInput" accept="image/*">
+            <p>Selecione uma imagem para ver a diferenca entre compressao lossy e lossless.</p>
+            <div id="controls" style="display: none;">
+                <label for="compressionType">Tipo de Compressao Lossy:</label>
+                <select id="compressionType">
+                    <option value="image/jpeg">JPEG</option>
+                    <option value="image/webp">WebP</option>
+                </select>
+                <label for="quality">Intensidade (Qualidade):</label>
+                <input type="range" id="quality" min="0.1" max="1" step="0.1" value="0.7">
+                <span id="qualityValue">0.7</span>
+            </div>
+        </section>
+
+        <section id="comparacao">
+            <h2>Comparacao Lado a Lado</h2>
+            <div class="comparison-container">
+                <div class="comparison-item">
+                    <h3>Original</h3>
+                    <img id="original-img" src="" alt="Imagem Original" style="display: none;">
+                    <p id="original-size"></p>
+                    <a id="download-original" download="original.png" style="display: none;">Baixar Original</a>
+                </div>
+                <div class="comparison-item">
+                    <h3>Com Perda (Lossy)</h3>
+                    <img id="lossy-img" src="" alt="Imagem Lossy" style="display: none;">
+                    <p id="lossy-size"></p>
+                    <a id="download-lossy" download="lossy.jpg" style="display: none;">Baixar Lossy</a>
+                </div>
+                <div class="comparison-item">
+                    <h3>Sem Perda (Lossless - PNG)</h3>
+                    <img id="lossless-img" src="" alt="Imagem Lossless" style="display: none;">
+                    <p id="lossless-size"></p>
+                    <a id="download-lossless" download="lossless.png" style="display: none;">Baixar Lossless</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Demonstracao de Compressao de Imagens</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
